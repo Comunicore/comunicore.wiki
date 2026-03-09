@@ -1,1 +1,1 @@
-Welcome to the forum-interaction-analytics wiki!
+Welcome to the Comunicore wiki!
