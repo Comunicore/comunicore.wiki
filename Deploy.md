@@ -2,7 +2,7 @@
 |---|---|---|---|
 |`merge`|`main`|https://comunicore.mooo.com/|нужно одобрение для `merge`|
 |`push`|`deploy`|https://comunicore.mooo.com/|CI отработает сразу, без одобрения|
-|`push`|`deploy_test`|https://test.comunicore.eu.cc/|тестовое окружение, приложение завершится через 12 часов, данные берутся из production при каждом развертывании|
+|`push`|`deploy_test`|https://test-comunicore.mooo.com/|тестовое окружение, приложение завершится через 12 часов, данные берутся из production при каждом развертывании|
 
 Развертывание приложения делается через CI GitHub на VPS.
 
